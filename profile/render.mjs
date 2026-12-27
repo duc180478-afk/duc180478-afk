@@ -768,11 +768,7 @@ for (const mode of ["light", "dark"]) {
 }
 
 function pic(name, alt) {
-  return `<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/cards/${name}-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./profile/cards/${name}-light.svg">
-  <img alt="${esc(alt)}" src="./profile/cards/${name}-dark.svg" width="100%">
-</picture>`;
+  return `<img alt="${esc(alt)}" src="./profile/cards/${name}-light.svg" width="100%">`;
 }
 
 const readme = `<div align="center">
