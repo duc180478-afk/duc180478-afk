@@ -18,42 +18,42 @@
   
     <text x="26" y="40" font-size="16" font-weight="700" class="fg">LANGUAGES (10×10)</text>
     
-    <path fill="#3178c6" d="M30 72h15.8v15.8h-15.8zM49 72h15.8v15.8h-15.8zM68 72h15.8v15.8h-15.8zM87 72h15.8v15.8h-15.8zM106 72h15.8v15.8h-15.8zM125 72h15.8v15.8h-15.8zM144 72h15.8v15.8h-15.8zM163 72h15.8v15.8h-15.8zM182 72h15.8v15.8h-15.8zM201 72h15.8v15.8h-15.8zM30 91h15.8v15.8h-15.8zM49 91h15.8v15.8h-15.8zM68 91h15.8v15.8h-15.8zM87 91h15.8v15.8h-15.8zM106 91h15.8v15.8h-15.8zM125 91h15.8v15.8h-15.8zM144 91h15.8v15.8h-15.8zM163 91h15.8v15.8h-15.8zM182 91h15.8v15.8h-15.8zM201 91h15.8v15.8h-15.8zM30 110h15.8v15.8h-15.8zM49 110h15.8v15.8h-15.8zM68 110h15.8v15.8h-15.8zM87 110h15.8v15.8h-15.8zM106 110h15.8v15.8h-15.8zM125 110h15.8v15.8h-15.8zM144 110h15.8v15.8h-15.8zM163 110h15.8v15.8h-15.8zM182 110h15.8v15.8h-15.8zM201 110h15.8v15.8h-15.8zM30 129h15.8v15.8h-15.8zM49 129h15.8v15.8h-15.8zM68 129h15.8v15.8h-15.8zM87 129h15.8v15.8h-15.8zM106 129h15.8v15.8h-15.8zM125 129h15.8v15.8h-15.8zM144 129h15.8v15.8h-15.8zM163 129h15.8v15.8h-15.8zM182 129h15.8v15.8h-15.8zM201 129h15.8v15.8h-15.8zM30 148h15.8v15.8h-15.8zM49 148h15.8v15.8h-15.8zM68 148h15.8v15.8h-15.8zM87 148h15.8v15.8h-15.8zM106 148h15.8v15.8h-15.8zM125 148h15.8v15.8h-15.8zM144 148h15.8v15.8h-15.8zM163 148h15.8v15.8h-15.8zM182 148h15.8v15.8h-15.8zM201 148h15.8v15.8h-15.8zM30 167h15.8v15.8h-15.8zM49 167h15.8v15.8h-15.8zM68 167h15.8v15.8h-15.8zM87 167h15.8v15.8h-15.8zM106 167h15.8v15.8h-15.8zM125 167h15.8v15.8h-15.8zM144 167h15.8v15.8h-15.8zM163 167h15.8v15.8h-15.8zM182 167h15.8v15.8h-15.8z"/><path fill="#3572A5" d="M201 167h15.8v15.8h-15.8zM30 186h15.8v15.8h-15.8zM49 186h15.8v15.8h-15.8zM68 186h15.8v15.8h-15.8zM87 186h15.8v15.8h-15.8zM106 186h15.8v15.8h-15.8zM125 186h15.8v15.8h-15.8zM144 186h15.8v15.8h-15.8zM163 186h15.8v15.8h-15.8zM182 186h15.8v15.8h-15.8zM201 186h15.8v15.8h-15.8zM30 205h15.8v15.8h-15.8zM49 205h15.8v15.8h-15.8zM68 205h15.8v15.8h-15.8zM87 205h15.8v15.8h-15.8zM106 205h15.8v15.8h-15.8zM125 205h15.8v15.8h-15.8zM144 205h15.8v15.8h-15.8zM163 205h15.8v15.8h-15.8zM182 205h15.8v15.8h-15.8z"/><path fill="#663399" d="M201 205h15.8v15.8h-15.8zM30 224h15.8v15.8h-15.8zM49 224h15.8v15.8h-15.8zM68 224h15.8v15.8h-15.8zM87 224h15.8v15.8h-15.8zM106 224h15.8v15.8h-15.8z"/><path fill="#f1e05a" d="M125 224h15.8v15.8h-15.8zM144 224h15.8v15.8h-15.8zM163 224h15.8v15.8h-15.8zM182 224h15.8v15.8h-15.8zM201 224h15.8v15.8h-15.8zM30 243h15.8v15.8h-15.8z"/><path fill="#384d54" d="M49 243h15.8v15.8h-15.8zM68 243h15.8v15.8h-15.8zM87 243h15.8v15.8h-15.8zM106 243h15.8v15.8h-15.8zM125 243h15.8v15.8h-15.8z"/><path fill="#89e051" d="M144 243h15.8v15.8h-15.8zM163 243h15.8v15.8h-15.8zM182 243h15.8v15.8h-15.8zM201 243h15.8v15.8h-15.8z"/>
+    <path fill="#e34c26" d="M30 72h15.8v15.8h-15.8zM49 72h15.8v15.8h-15.8zM68 72h15.8v15.8h-15.8zM87 72h15.8v15.8h-15.8zM106 72h15.8v15.8h-15.8zM125 72h15.8v15.8h-15.8zM144 72h15.8v15.8h-15.8zM163 72h15.8v15.8h-15.8zM182 72h15.8v15.8h-15.8zM201 72h15.8v15.8h-15.8zM30 91h15.8v15.8h-15.8zM49 91h15.8v15.8h-15.8zM68 91h15.8v15.8h-15.8zM87 91h15.8v15.8h-15.8zM106 91h15.8v15.8h-15.8zM125 91h15.8v15.8h-15.8zM144 91h15.8v15.8h-15.8zM163 91h15.8v15.8h-15.8zM182 91h15.8v15.8h-15.8zM201 91h15.8v15.8h-15.8zM30 110h15.8v15.8h-15.8zM49 110h15.8v15.8h-15.8zM68 110h15.8v15.8h-15.8zM87 110h15.8v15.8h-15.8zM106 110h15.8v15.8h-15.8zM125 110h15.8v15.8h-15.8zM144 110h15.8v15.8h-15.8zM163 110h15.8v15.8h-15.8zM182 110h15.8v15.8h-15.8zM201 110h15.8v15.8h-15.8zM30 129h15.8v15.8h-15.8zM49 129h15.8v15.8h-15.8zM68 129h15.8v15.8h-15.8zM87 129h15.8v15.8h-15.8zM106 129h15.8v15.8h-15.8zM125 129h15.8v15.8h-15.8zM144 129h15.8v15.8h-15.8zM163 129h15.8v15.8h-15.8zM182 129h15.8v15.8h-15.8zM201 129h15.8v15.8h-15.8zM30 148h15.8v15.8h-15.8zM49 148h15.8v15.8h-15.8zM68 148h15.8v15.8h-15.8zM87 148h15.8v15.8h-15.8zM106 148h15.8v15.8h-15.8zM125 148h15.8v15.8h-15.8zM144 148h15.8v15.8h-15.8zM163 148h15.8v15.8h-15.8zM182 148h15.8v15.8h-15.8zM201 148h15.8v15.8h-15.8zM30 167h15.8v15.8h-15.8zM49 167h15.8v15.8h-15.8zM68 167h15.8v15.8h-15.8zM87 167h15.8v15.8h-15.8zM106 167h15.8v15.8h-15.8zM125 167h15.8v15.8h-15.8zM144 167h15.8v15.8h-15.8zM163 167h15.8v15.8h-15.8zM182 167h15.8v15.8h-15.8zM201 167h15.8v15.8h-15.8zM30 186h15.8v15.8h-15.8z"/><path fill="#f1e05a" d="M49 186h15.8v15.8h-15.8zM68 186h15.8v15.8h-15.8zM87 186h15.8v15.8h-15.8zM106 186h15.8v15.8h-15.8zM125 186h15.8v15.8h-15.8zM144 186h15.8v15.8h-15.8zM163 186h15.8v15.8h-15.8zM182 186h15.8v15.8h-15.8zM201 186h15.8v15.8h-15.8zM30 205h15.8v15.8h-15.8zM49 205h15.8v15.8h-15.8zM68 205h15.8v15.8h-15.8zM87 205h15.8v15.8h-15.8zM106 205h15.8v15.8h-15.8zM125 205h15.8v15.8h-15.8zM144 205h15.8v15.8h-15.8z"/><path fill="#3178c6" d="M163 205h15.8v15.8h-15.8zM182 205h15.8v15.8h-15.8zM201 205h15.8v15.8h-15.8zM30 224h15.8v15.8h-15.8zM49 224h15.8v15.8h-15.8zM68 224h15.8v15.8h-15.8zM87 224h15.8v15.8h-15.8zM106 224h15.8v15.8h-15.8zM125 224h15.8v15.8h-15.8zM144 224h15.8v15.8h-15.8zM163 224h15.8v15.8h-15.8zM182 224h15.8v15.8h-15.8zM201 224h15.8v15.8h-15.8zM30 243h15.8v15.8h-15.8zM49 243h15.8v15.8h-15.8z"/><path fill="#3572A5" d="M68 243h15.8v15.8h-15.8zM87 243h15.8v15.8h-15.8zM106 243h15.8v15.8h-15.8zM125 243h15.8v15.8h-15.8zM144 243h15.8v15.8h-15.8z"/><path fill="#663399" d="M163 243h15.8v15.8h-15.8zM182 243h15.8v15.8h-15.8z"/><path fill="#384d54" d="M201 243h15.8v15.8h-15.8z"/>
     <g>
-      <rect x="252" y="74" width="14" height="14" rx="3" fill="#3178c6"/>
-      <text x="276" y="86" font-size="15" font-weight="600" fill="#FBF3EC">TypeScript</text>
+      <rect x="252" y="74" width="14" height="14" rx="3" fill="#e34c26"/>
+      <text x="276" y="86" font-size="15" font-weight="600" fill="#FBF3EC">HTML</text>
       
-      <text x="572" y="86" text-anchor="end" font-size="15" font-weight="700" fill="#A98F8B">59%</text>
+      <text x="572" y="86" text-anchor="end" font-size="15" font-weight="700" fill="#A98F8B">61%</text>
     </g>
 <g>
-      <rect x="252" y="104" width="14" height="14" rx="3" fill="#3572A5"/>
-      <text x="276" y="116" font-size="15" font-weight="600" fill="#FBF3EC">Python</text>
+      <rect x="252" y="104" width="14" height="14" rx="3" fill="#f1e05a"/>
+      <text x="276" y="116" font-size="15" font-weight="600" fill="#FBF3EC">JavaScript</text>
       
-      <text x="572" y="116" text-anchor="end" font-size="15" font-weight="700" fill="#A98F8B">20%</text>
+      <text x="572" y="116" text-anchor="end" font-size="15" font-weight="700" fill="#A98F8B">16%</text>
     </g>
 <g>
-      <rect x="252" y="134" width="14" height="14" rx="3" fill="#663399"/>
-      <text x="276" y="146" font-size="15" font-weight="600" fill="#FBF3EC">CSS</text>
+      <rect x="252" y="134" width="14" height="14" rx="3" fill="#3178c6"/>
+      <text x="276" y="146" font-size="15" font-weight="600" fill="#FBF3EC">TypeScript</text>
       
-      <text x="572" y="146" text-anchor="end" font-size="15" font-weight="700" fill="#A98F8B">6%</text>
+      <text x="572" y="146" text-anchor="end" font-size="15" font-weight="700" fill="#A98F8B">15%</text>
     </g>
 <g>
-      <rect x="252" y="164" width="14" height="14" rx="3" fill="#f1e05a"/>
-      <text x="276" y="176" font-size="15" font-weight="600" fill="#FBF3EC">JavaScript</text>
+      <rect x="252" y="164" width="14" height="14" rx="3" fill="#3572A5"/>
+      <text x="276" y="176" font-size="15" font-weight="600" fill="#FBF3EC">Python</text>
       
-      <text x="572" y="176" text-anchor="end" font-size="15" font-weight="700" fill="#A98F8B">6%</text>
+      <text x="572" y="176" text-anchor="end" font-size="15" font-weight="700" fill="#A98F8B">5%</text>
     </g>
 <g>
-      <rect x="252" y="194" width="14" height="14" rx="3" fill="#384d54"/>
-      <text x="276" y="206" font-size="15" font-weight="600" fill="#FBF3EC">Dockerfile</text>
+      <rect x="252" y="194" width="14" height="14" rx="3" fill="#663399"/>
+      <text x="276" y="206" font-size="15" font-weight="600" fill="#FBF3EC">CSS</text>
       
-      <text x="572" y="206" text-anchor="end" font-size="15" font-weight="700" fill="#A98F8B">5%</text>
+      <text x="572" y="206" text-anchor="end" font-size="15" font-weight="700" fill="#A98F8B">2%</text>
     </g>
 <g>
-      <rect x="252" y="224" width="14" height="14" rx="3" fill="#89e051"/>
-      <text x="276" y="236" font-size="15" font-weight="600" fill="#FBF3EC">Shell</text>
+      <rect x="252" y="224" width="14" height="14" rx="3" fill="#384d54"/>
+      <text x="276" y="236" font-size="15" font-weight="600" fill="#FBF3EC">Dockerfile</text>
       
-      <text x="572" y="236" text-anchor="end" font-size="15" font-weight="700" fill="#A98F8B">4%</text>
+      <text x="572" y="236" text-anchor="end" font-size="15" font-weight="700" fill="#A98F8B">1%</text>
     </g>
   
 </svg>
