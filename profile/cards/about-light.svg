@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="304" viewBox="0 0 600 304" role="img" aria-label="Captain's Log and git log">
+  <title>Captain's Log and git log</title>
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .muted { fill: #7A5E5A; }
+    .fg { fill: #1E0B0C; }
+    .fade-in { animation: softIn 0.8s ease-out both; }
+    @keyframes softIn { from { opacity: 0; } to { opacity: 1; } }
+    
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="598.5" height="302.5" rx="18" fill="#FFFFFF" stroke="#EAD3CC" stroke-width="1.5"/>
+  
+    <rect x="10" y="10" width="580" height="284" rx="13" fill="#FFFFFF" stroke="#D6BD8D" stroke-width="1.3"/>
+    <text x="28" y="38" font-size="10.5" font-weight="700" fill="#8A6220" letter-spacing="1.2">01 / CAPTAIN'S LOG</text>
+    
+    <text x="28" y="76" font-size="30" font-weight="800" fill="#1E0B0C">DucDuc</text>
+    <text x="572" y="72" text-anchor="end" font-size="12" font-weight="700" fill="#F5B700">@duc180478-afk</text>
+    <text x="28" y="98" font-size="11.5" font-weight="700" fill="#7A5E5A">Vietnam  ·  GITHUB / 2024</text>
+    <text x="28" y="122" font-size="12.5" class="fg">Mình viết code cùng AI, bắt đầu từ một ý tưở</text>
+    <text x="28" y="140" font-size="12.5" class="fg">ng nhỏ rồi đưa lên GitHub để thử, học và làm tốt hơn</text>
+    <line x1="28" y1="152" x2="572" y2="152" stroke="#D6BD8D" stroke-width="1" stroke-dasharray="4 4"/>
+    <g>
+      <text x="64" y="176" text-anchor="middle" font-size="22" font-weight="800" fill="#B90E14">34</text>
+      <text x="64" y="194" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7A5E5A" letter-spacing="0.6">ĐÓNG GÓP</text>
+      <circle cx="116" cy="172" r="2" fill="#F5B700" fill-opacity="0.7"/>
+    </g><g>
+      <text x="168" y="176" text-anchor="middle" font-size="22" font-weight="800" fill="#1E0B0C">4</text>
+      <text x="168" y="194" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7A5E5A" letter-spacing="0.6">REPO</text>
+      <circle cx="220" cy="172" r="2" fill="#F5B700" fill-opacity="0.7"/>
+    </g><g>
+      <text x="272" y="176" text-anchor="middle" font-size="22" font-weight="800" fill="#1E0B0C">1</text>
+      <text x="272" y="194" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7A5E5A" letter-spacing="0.6">SAO</text>
+      <circle cx="324" cy="172" r="2" fill="#F5B700" fill-opacity="0.7"/>
+    </g><g>
+      <text x="376" y="176" text-anchor="middle" font-size="22" font-weight="800" fill="#1E0B0C">0</text>
+      <text x="376" y="194" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7A5E5A" letter-spacing="0.6">THEO DÕI</text>
+      
+    </g>
+    <line x1="28" y1="208" x2="572" y2="208" stroke="#D6BD8D" stroke-width="1"/>
+    <line x1="36" y1="228" x2="36" y2="276" stroke="#E1141A" stroke-width="2"/>
+    <g>
+      <circle cx="36" cy="228" r="4.5" fill="#F5B700"/>
+      <text x="50" y="232" font-size="11.5">
+        <tspan fill="#E1141A" font-weight="700">59ebee9</tspan>
+        <tspan fill="#F5B700" font-weight="700"> (HEAD)</tspan>
+        <tspan fill="#1E0B0C"> feat(profile): DucDuc mobile card + sw</tspan>
+      </text>
+    </g>
+<g>
+      <circle cx="36" cy="252" r="4.5" fill="#E1141A"/>
+      <text x="50" y="256" font-size="11.5">
+        <tspan fill="#E1141A" font-weight="700">9c95e09</tspan>
+        
+        <tspan fill="#1E0B0C"> feat(stack): crowned Vibe Code with custom SVG</tspan>
+      </text>
+    </g>
+<g>
+      <circle cx="36" cy="276" r="4.5" fill="#E1141A"/>
+      <text x="50" y="280" font-size="11.5">
+        <tspan fill="#E1141A" font-weight="700">54db6b5</tspan>
+        
+        <tspan fill="#1E0B0C"> ship(tools): automated SVG cards via Actions</tspan>
+      </text>
+    </g>
+  
+</svg>

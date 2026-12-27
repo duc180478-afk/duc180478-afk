@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="82" viewBox="0 0 600 82" role="img" aria-label="Footer">
+  <title>Footer</title>
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .muted { fill: #7A5E5A; }
+    .fg { fill: #1E0B0C; }
+    .fade-in { animation: softIn 0.8s ease-out both; }
+    @keyframes softIn { from { opacity: 0; } to { opacity: 1; } }
+    
+    .ft-sweep { animation: ftScan 3.4s linear infinite; }
+    @keyframes ftScan {
+      0% { transform: translateX(0); opacity: 0; }
+      15%, 80% { opacity: 0.9; }
+      100% { transform: translateX(198px); opacity: 0; }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      * { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="598.5" height="80.5" rx="18" fill="#FFFFFF" stroke="#EAD3CC" stroke-width="1.5"/>
+  
+    <text x="26" y="46" font-size="14" font-weight="700" class="fg">$ git push origin main</text>
+    <path fill="#E1141A" d="M242 34h8v14h-8zM253 34h8v14h-8zM264 34h8v14h-8zM275 34h8v14h-8zM286 34h8v14h-8zM297 34h8v14h-8zM308 34h8v14h-8zM319 34h8v14h-8zM330 34h8v14h-8zM341 34h8v14h-8zM352 34h8v14h-8zM363 34h8v14h-8zM374 34h8v14h-8zM385 34h8v14h-8zM396 34h8v14h-8zM407 34h8v14h-8zM418 34h8v14h-8zM429 34h8v14h-8z"/>
+    <rect class="ft-sweep" x="242" y="34" width="22" height="14" rx="2" fill="#FFE680"/>
+    <text x="574" y="46" text-anchor="end" font-size="13" font-weight="700" fill="#9A0B10">Up-to-date</text>
+  
+</svg>

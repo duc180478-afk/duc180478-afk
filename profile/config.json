@@ -1,0 +1,115 @@
+{
+  "githubUsername": "duc180478-afk",
+  "displayName": "DUCDUC",
+  "role": "Vibe coding & game tooling · Builder",
+  "location": "Vietnam",
+  "bio": "Mình viết code cùng AI, bắt đầu từ một ý tưởng nhỏ rồi đưa lên GitHub để thử, học và làm tốt hơn.",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "grid": 36,
+    "shades": 8,
+    "contrast": 1.28,
+    "bgThreshold": 0.90,
+    "invertInDark": true
+  },
+  "colors": {
+    "light": {
+      "card": "#FFFFFF",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "avatarRamp": [
+        "#FFFFFF",
+        "#F7DDD8",
+        "#F7C6BF",
+        "#F2A39A",
+        "#EA7A72",
+        "#E24E4B",
+        "#E1141A",
+        "#B90E14",
+        "#8E0A0E",
+        "#4A0608"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "avatarRamp": [
+        "#140A0B",
+        "#2A0B0E",
+        "#450D12",
+        "#681016",
+        "#8E1218",
+        "#B8131A",
+        "#E1141A",
+        "#F04448",
+        "#F8878A",
+        "#FFE1DE"
+      ]
+    }
+  },
+  "about": [
+    { "message": "feat(profile): DucDuc mobile card + sweep sheen", "date": "today" },
+    { "message": "feat(stack): crowned Vibe Code with custom SVG", "date": "this week" },
+    { "message": "ship(tools): automated SVG cards via Actions", "date": "last month" },
+    { "message": "init: started shipping ideas with AI", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "Vibe Code", "custom": "vibecode", "crown": true },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Java", "custom": "java" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Linux", "icon": "linux" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+  "sampleLanguages": [
+    { "name": "Vibe Code", "percent": 42, "color": "#F5B700", "crown": true },
+    { "name": "JavaScript", "percent": 26, "color": "#E1141A" },
+    { "name": "Python", "percent": 18, "color": "#F08A80" },
+    { "name": "Java", "percent": 14, "color": "#9A0B10" }
+  ],
+  "projects": [
+    {
+      "name": "profile-cards",
+      "url": "https://github.com/YOUR-USERNAME/YOUR-USERNAME",
+      "description": "Animated SVG GitHub profile README powered by pure contribution squares.",
+      "language": "JavaScript",
+      "langColor": "#F5B700",
+      "tags": ["svg", "github-actions", "vibe-code"]
+    },
+    {
+      "name": "mem-scanner",
+      "url": "https://github.com/YOUR-USERNAME/mem-scanner",
+      "description": "Fast AOB pattern scanner and pointer-chain resolver with build validation.",
+      "language": "C++",
+      "langColor": "#E1141A",
+      "tags": ["cpp20", "win32", "reversing"]
+    },
+    {
+      "name": "dx11-overlay",
+      "url": "https://github.com/YOUR-USERNAME/dx11-overlay",
+      "description": "Minimal external transparent overlay with clean resize and device recovery.",
+      "language": "C++",
+      "langColor": "#E1141A",
+      "tags": ["dx11", "imgui", "overlay"]
+    },
+    {
+      "name": "save-inspector",
+      "url": "https://github.com/YOUR-USERNAME/save-inspector",
+      "description": "Binary save format parser with checksum verification and automatic backups.",
+      "language": "Python",
+      "langColor": "#F08A80",
+      "tags": ["python", "binary", "cli"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/YOUR-USERNAME" },
+    { "label": "Instagram", "icon": "instagram", "url": "https://instagram.com/YOUR-USERNAME" },
+    { "label": "LinkedIn", "custom": "linkedin", "url": "https://linkedin.com/in/YOUR-USERNAME" },
+    { "label": "Email", "icon": "gmail", "url": "mailto:you@example.com" }
+  ]
+}
