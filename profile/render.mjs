@@ -211,6 +211,20 @@ const avatarData = decodeAvatarGrid();
 // Quantize & RLE-merge horizontal same-color pixels into single <path> per color!
 // Drastically cuts SVG DOM nodes for buttery 60fps mobile rendering.
 function buildAvatarSvg(theme, mode, avatarX, avatarY, boxSize) {
+  const avatarCfg = config.avatar || {};
+  const filePath = path.join(root, avatarCfg.path || "profile/avatar.jpg");
+  if (avatarCfg.mode === "photo" && fs.existsSync(filePath)) {
+    const ext = filePath.toLowerCase().endsWith(".png") ? "png" : "jpeg";
+    const b64 = fs.readFileSync(filePath).toString("base64");
+    const clipId = `avClip-${mode}`;
+    return `<defs>
+    <clipPath id="${clipId}">
+      <rect x="${avatarX}" y="${avatarY}" width="${boxSize}" height="${boxSize}" rx="15"/>
+    </clipPath>
+  </defs>
+  <rect x="${avatarX - 5}" y="${avatarY - 5}" width="${boxSize + 10}" height="${boxSize + 10}" rx="18" fill="${theme.squares[0]}" fill-opacity="${mode === "dark" ? "0.45" : "0.6"}" stroke="#F5B700" stroke-opacity="0.7" stroke-width="1.6"/>
+  <image class="fade-in" href="data:image/${ext};base64,${b64}" x="${avatarX}" y="${avatarY}" width="${boxSize}" height="${boxSize}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${clipId})"/>`;
+  }
   if (!avatarData) return "";
   const { grid, cells, contrast, bgThreshold } = avatarData;
   const step = boxSize / grid;
@@ -404,7 +418,7 @@ function renderMobileHeader(theme, mode) {
     <path d="M18 28 V18 H28 M${MW - 28} 18 H${MW - 18} V28 M18 ${H - 28} V${H - 18} H28 M${MW - 28} ${H - 18} H${MW - 18} V${H - 28}" fill="none" stroke="${gold}" stroke-width="2" stroke-linecap="round"/>
     ${avatarSvg}
     <text x="${left}" y="72" font-size="11.5" font-weight="700" fill="${gold}" letter-spacing="1.6">✦ THE GRAND BUILD ✦</text>
-    <text x="${left}" y="92" font-size="12.5" font-weight="600" class="muted">@${esc(config.githubUsername)} · ${avatarData ? `${avatarData.grid}×${avatarData.grid} px` : ""}</text>
+    <text x="${left}" y="92" font-size="12.5" font-weight="600" class="muted">@${esc(config.githubUsername)}${config.avatar?.mode === "photo" ? "" : (avatarData ? ` · ${avatarData.grid}×${avatarData.grid} px` : "")}</text>
     <path fill="${theme.squares[0]}" fill-opacity="0.55" d="${dimPaths.join("")}"/>
     <path class="nm-glow" fill="${mode === "dark" ? "#FF5A5E" : "#E1141A"}" d="${litPaths.join("")}"/>
     <line x1="${left}" y1="184" x2="${MW - 26}" y2="184" stroke="${gold}" stroke-opacity="0.45" stroke-width="1.2"/>
@@ -833,7 +847,7 @@ const previewHtml = `<!DOCTYPE html>
   <div class="bar">
     <div>
       <div class="title">DucDuc · Mobile Edition + Sweep Sheen</div>
-      <div class="sub">36×36 RLE · Vibe Code Crown · Live GitHub API Data</div>
+      <div class="sub">Portrait Avatar · Vibe Code Crown · Live GitHub API Data</div>
     </div>
     <div class="btns">
       <button id="btnDark" onclick="setMode('dark')">Dark</button>

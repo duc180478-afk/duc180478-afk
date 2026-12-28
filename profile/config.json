@@ -6,6 +6,7 @@
   "bio": "Mình viết code cùng AI, bắt đầu từ một ý tưởng nhỏ rồi đưa lên GitHub để thử, học và làm tốt hơn.",
   "avatar": {
     "path": "profile/avatar.jpg",
+    "mode": "photo",
     "grid": 36,
     "shades": 8,
     "contrast": 1.28,
