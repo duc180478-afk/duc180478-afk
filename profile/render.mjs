@@ -227,29 +227,56 @@ function buildAvatarSvg(theme, mode, avatarX, avatarY, boxSize) {
   }
   if (!avatarData) return "";
   const { grid, cells, contrast, bgThreshold } = avatarData;
+  const autoLevels = Boolean(config.avatar?.autoLevels);
+  let lowLum = 0.0;
+  let highLum = 1.0;
+  if (autoLevels) {
+    const sorted = Array.from(cells).sort((a, b) => a - b);
+    lowLum = sorted[Math.floor(sorted.length * 0.04)] ?? 0.0;
+    highLum = sorted[Math.floor(sorted.length * 0.96)] ?? 1.0;
+    if (highLum - lowLum < 0.15) {
+      lowLum = 0.0;
+      highLum = 1.0;
+    }
+  }
   const step = boxSize / grid;
   const ramp = theme.avatarRamp;
   const maxIdx = ramp.length - 1;
   const colorPaths = new Map();
 
+  const getIdx = (l) => {
+    let norm = l;
+    if (autoLevels) {
+      norm = Math.max(0, Math.min(1, (l - lowLum) / (highLum - lowLum)));
+    }
+    const d = Math.max(0, Math.min(1, (1 - norm - 0.03) * contrast));
+    return Math.max(0, Math.min(maxIdx, Math.round(d * maxIdx)));
+  };
+
   for (let gy = 0; gy < grid; gy += 1) {
     let gx = 0;
     while (gx < grid) {
       const lum = cells[gy * grid + gx];
-      if (lum >= bgThreshold) {
+      const normLum = autoLevels
+        ? Math.max(0, Math.min(1, (lum - lowLum) / (highLum - lowLum)))
+        : lum;
+      if (normLum >= bgThreshold) {
         gx += 1;
         continue;
       }
-      const getIdx = (l) => {
-        const d = Math.max(0, Math.min(1, (1 - l - 0.05) * contrast));
-        return Math.max(1, Math.min(maxIdx, Math.round(d * maxIdx)));
-      };
       const idx = getIdx(lum);
-      const color = ramp[idx];
+      if (idx === 0 && !autoLevels) {
+        gx += 1;
+        continue;
+      }
+      const color = ramp[Math.max(1, idx)];
       let run = 1;
       while (gx + run < grid) {
         const nl = cells[gy * grid + gx + run];
-        if (nl >= bgThreshold || getIdx(nl) !== idx) break;
+        const nNorm = autoLevels
+          ? Math.max(0, Math.min(1, (nl - lowLum) / (highLum - lowLum)))
+          : nl;
+        if (nNorm >= bgThreshold || getIdx(nl) !== idx) break;
         run += 1;
       }
       const x = (avatarX + gx * step).toFixed(1);
@@ -847,7 +874,7 @@ const previewHtml = `<!DOCTYPE html>
   <div class="bar">
     <div>
       <div class="title">DucDuc · Mobile Edition + Sweep Sheen</div>
-      <div class="sub">Portrait Avatar · Vibe Code Crown · Live GitHub API Data</div>
+      <div class="sub">40×40 Pixel RLE · Vibe Code Crown · Live GitHub API Data</div>
     </div>
     <div class="btns">
       <button id="btnDark" onclick="setMode('dark')">Dark</button>
