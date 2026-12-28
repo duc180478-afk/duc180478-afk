@@ -23,7 +23,7 @@
     <text x="28" y="140" font-size="12.5" class="fg">ng nhỏ rồi đưa lên GitHub để thử, học và làm tốt hơn</text>
     <line x1="28" y1="152" x2="572" y2="152" stroke="#D6BD8D" stroke-width="1" stroke-dasharray="4 4"/>
     <g>
-      <text x="64" y="176" text-anchor="middle" font-size="22" font-weight="800" fill="#B90E14">38</text>
+      <text x="64" y="176" text-anchor="middle" font-size="22" font-weight="800" fill="#B90E14">39</text>
       <text x="64" y="194" text-anchor="middle" font-size="9.5" font-weight="700" fill="#7A5E5A" letter-spacing="0.6">ĐÓNG GÓP</text>
       <circle cx="116" cy="172" r="2" fill="#F5B700" fill-opacity="0.7"/>
     </g><g>
